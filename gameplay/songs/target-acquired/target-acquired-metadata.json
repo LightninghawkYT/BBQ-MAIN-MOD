@@ -1,0 +1,39 @@
+{
+ "version": "2.2.9",
+ "songName": "Target Acquired",
+ "artist": "ThatJan",
+ "charter": "ThatJan",
+ "offsets": { },
+ "playData": {
+  "difficulties": ["easy", "normal", "hard"],
+  "characters": {
+   "player": "bf",
+   "girlfriend": "gf",
+   "opponent": "dad",
+   "opponentVocals": [
+    "dad"
+   ],
+   "playerVocals": [
+    "bf"
+   ]
+  },
+  "stage": "mainStage",
+  "noteStyle": "funkin",
+  "ratings": {
+   "normal": 4
+  },
+  "album": "volume1",
+  "stickerPack": "default",
+  "previewStart": 0.590361445783133,
+  "previewEnd": 0.879518072289157
+ },
+ "generatedBy": "Friday Night Funkin' - v0.8.7",
+ "timeChanges": [
+  {
+   "t": 0,
+   "b": 0,
+   "bpm": 160,
+   "bt": [4, 4, 4, 4]
+  }
+ ]
+}
