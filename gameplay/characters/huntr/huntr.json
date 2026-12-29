@@ -1,0 +1,39 @@
+{
+  "version": "1.0.0",
+  "name": "HUNTR",
+  "assetPath": "fnf-bbq-smileyface:gameplay/characters/huntr/huntr",
+  "renderType": "animateatlas",
+  "healthIcon": {
+    "id": "bf"
+  },
+  "flipX": false,
+  "offsets": [17, 15],
+  "cameraOffsets": [17, 15],
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "idle",
+      "offsets": [0, 0]
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "left note",
+      "offsets": [0, 0]
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "down note",
+      "offsets": [0, 0]
+    },
+    {
+      "name": "singUP",
+      "prefix": "up note",
+      "offsets": [0, 0]
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "right note",
+      "offsets": [0, 0]
+    }
+  ]
+}
