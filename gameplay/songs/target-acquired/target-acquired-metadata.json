@@ -5,7 +5,11 @@
  "charter": "ThatJan",
  "offsets": { },
  "playData": {
-  "difficulties": ["easy", "normal", "hard"],
+  "difficulties": [
+   "easy",
+   "normal",
+   "hard"
+  ],
   "characters": {
    "player": "bf",
    "girlfriend": "gf",
@@ -20,12 +24,13 @@
   "stage": "mainStage",
   "noteStyle": "funkin",
   "ratings": {
-   "normal": 4
+   "normal": 4,
+   "hard": 0
   },
   "album": "volume1",
   "stickerPack": "default",
   "previewStart": 0.590361445783133,
-  "previewEnd": 0.879518072289157
+  "previewEnd": 0.000807954710407897
  },
  "generatedBy": "Friday Night Funkin' - v0.8.7",
  "timeChanges": [
