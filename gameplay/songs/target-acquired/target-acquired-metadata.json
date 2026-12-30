@@ -2,7 +2,7 @@
  "version": "2.2.9",
  "songName": "Target Acquired",
  "artist": "ThatJan",
- "charter": "ThatJan",
+ "charter": "Marilly + LightningHawkYT",
  "offsets": { },
  "playData": {
   "difficulties": [
@@ -21,7 +21,7 @@
     "bf"
    ]
   },
-  "stage": "mainStage",
+  "stage": "mallXmas",
   "noteStyle": "funkin",
   "ratings": {
    "normal": 4,
@@ -30,7 +30,7 @@
   "album": "volume1",
   "stickerPack": "default",
   "previewStart": 0.590361445783133,
-  "previewEnd": 0.000807954710407897
+  "previewEnd": 0.975903614457831
  },
  "generatedBy": "Friday Night Funkin' - v0.8.7",
  "timeChanges": [
